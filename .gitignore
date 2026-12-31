@@ -1,0 +1,24 @@
+# Entorno y secretos
+.env
+.env.*
+*.log
+
+# Dependencias y compilados
+node_modules/
+vendor/
+packages/
+bin/
+obj/
+
+# Bases de datos locales
+*.mdf
+*.ldf
+
+# Web Page Maker
+*.wss
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
